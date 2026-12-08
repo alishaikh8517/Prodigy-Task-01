@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Apex Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Apex Solutions</a>
+      
+      <!-- Mobile hamburger toggle button -->
+      <button class="menu-toggle" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation links -->
+      <nav>
+        <ul class="nav-links">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Page Header / Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1>Contact Our Team</h1>
+        <p>Have questions about our services or want to discuss a potential project? Reach out to us below.</p>
+      </div>
+    </section>
+
+    <!-- Contact Form & Info Section -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Form -->
+          <div class="card">
+            <h2 class="section-title" style="font-size: 1.4rem;">Send a Message</h2>
+            <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you for reaching out! We will respond shortly.');">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+              </div>
+
+              <button type="submit" class="btn" style="align-self: flex-start;">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Contact Details -->
+          <div class="contact-info-box">
+            <h3>Office Information</h3>
+            <div class="info-item">
+              <strong>Address</strong>
+              <span>120 Tech Boulevard, Suite 400<br>San Francisco, CA 94107</span>
+            </div>
+            <div class="info-item">
+              <strong>Email</strong>
+              <span>contact@apexsolutions.com</span>
+            </div>
+            <div class="info-item">
+              <strong>Phone</strong>
+              <span>+1 (555) 321-9870</span>
+            </div>
+            <div class="info-item">
+              <strong>Working Hours</strong>
+              <span>Monday &ndash; Friday: 9:00 AM &ndash; 6:00 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Common questions regarding our consultations and process.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>How do we get started?</h3>
+            <p>Simply send us an email or fill out the contact form. We will schedule a free 30-minute discovery call to learn more about your goals and see if we are a good fit.</p>
+          </div>
+          <div class="card">
+            <h3>What is your typical project turnaround?</h3>
+            <p>Most initial audits and workflow implementations are completed within 4 to 8 weeks, depending on the scope and complexity of your requirements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">Apex Solutions</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Apex Solutions. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
